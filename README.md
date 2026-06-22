@@ -1,2 +1,2 @@
 # adladefi
-efi for l3 on aleo
+defi for l3 on aleo

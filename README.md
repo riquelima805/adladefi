@@ -30,12 +30,12 @@ And so on in the `callBridge` function calls. The rest of the interface (UI/UX, 
 
 This interface is a complete DeFi package (A-Side & B-Side), ready for production:
 
-* ** Home/Portfolio:** Total balance visualization, history chart (waveform), and asset distribution (allocation ring).
-* ** Swap (Asset Remix):** Token exchange interface with price impact calculation, routing, and configurable slippage.
-* ** Stake & Pools (Fan Club):** System to lock tokens, earn per-block rewards, and add/remove liquidity from pools.
-* ** Governance (Fan Council):** Proposal voting system with percentage progress bars for community decisions.
-* ** Activity Log:** Complete history of pending and confirmed transactions.
-* ** Built-in Demo Mode:** Allows users to test the interface and all functions without needing the browser extension installed.
+*  Home/Portfolio:** Total balance visualization, history chart (waveform), and asset distribution (allocation ring).
+*  Swap (Asset Remix):** Token exchange interface with price impact calculation, routing, and configurable slippage.
+*  Stake & Pools (Fan Club):** System to lock tokens, earn per-block rewards, and add/remove liquidity from pools.
+*  Governance (Fan Council):** Proposal voting system with percentage progress bars for community decisions.
+*  Activity Log:** Complete history of pending and confirmed transactions.
+*  Built-in Demo Mode:** Allows users to test the interface and all functions without needing the browser extension installed.
 
 ---
 
